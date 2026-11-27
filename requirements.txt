@@ -1,0 +1,11 @@
+# LangChain Core (Required for messages and LCEL)
+langchain-core
+
+# Groq Integration
+langchain-groq
+
+# Environment Variable Management
+python-dotenv
+
+# Web UI
+streamlit
