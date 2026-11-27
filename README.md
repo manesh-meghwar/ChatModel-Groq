@@ -2,6 +2,7 @@
 
 ![Chatbot Demo](images/Screenshot1.png) 
 ![Chatbot Demo](images/Screenshot2.png) 
+![Chatbot Demo](images/Screenshot3.png) 
 <!-- IMPORTANT: Make sure your screenshot is saved as images/screenshot.png in your repo. If you named it differently, change the link above! -->
 
 A context-aware, dynamic chatbot web application built with **Streamlit**, **LangChain**, and **Groq**. It uses the ultra-fast `openai/gpt-oss-20b` model to provide real-time responses while remembering the conversation history.
